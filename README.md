@@ -1,16 +1,24 @@
-## Hi there 👋
+# Bonjour, moi c'est Gordon ! 👋
 
-<!--
-**gordon1872/gordon1872** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Futur Developpeur Web & Hacker Gentil
+📍 Alger, Algerie | En recherche de stage
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Mon Projet
+👉 **Mon Portfolio Securite :** https://gordon1872.github.io/mon-portfolio-securite
+C'est mon premier site web, je l'ai cree moi-meme !
+
+### 🛠️ Ce que j'apprends
+- HTML / CSS
+- JavaScript
+- Cybersecurite
+- GitHub
+
+### 🎯 Mon Objectif
+Devenir Developpeur Web et travailler dans la securite informatique.
+Je suis motive, serieux, et j'apprends tous les jours !
+
+---
+
+⭐ N'hesite pas a visiter mon site et a me contacter !
