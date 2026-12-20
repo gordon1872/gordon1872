@@ -7,7 +7,7 @@
 
 ### 🚀 Mon Projet
 👉 **Mon Portfolio Securite :** https://gordon1872.github.io/mon-portfolio-securite
-C'est mon premier site web, je l'ai cree moi-meme !
+C'est mon premier site web, je l'ai cree moi-meme !🔐 **Mon Outil de Securite :** https://gordon1872.github.io/mon-verificateur-mot-de-passe/ - Mon outil de hacker gentil qui verifie si ton mot de passe est fort !
 
 ### 🛠️ Ce que j'apprends
 - HTML / CSS
